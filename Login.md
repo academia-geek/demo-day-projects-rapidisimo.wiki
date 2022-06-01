@@ -1,0 +1,1 @@
+![Login Vista Desktop](https://res.cloudinary.com/docutv7ug/image/upload/v1654105174/rapidisimo/Login_Desktop_wkyjjv.png)
